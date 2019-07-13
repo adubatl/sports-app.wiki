@@ -2,6 +2,9 @@ So first off let me say that standards are something that we should build and ta
 
 Please Feel free to add standards here, but do also read and discuss current standards.
 
+### Editor
+When it comes to some of these things having the right editor will help you immensely. I am a big fan of vim because of the customization it offers. It makes upholding these standards a piece of cake when you have packages like `vim-easy-align` and so on. I haven't touched VS Code but I heard that it was pretty bangin recently. 
+
 ## Spacing
 For now, unless we come to another decision there should always be a space before and after `:`, `=`, `{`, `}`, `(`, `)`, `=>`.
 
