@@ -82,3 +82,7 @@ I, personally, am a fan of the newline style as I find it to be a lot easier to 
 
 ## Single v Double Quotes
 My preference is if it deals with styling then it is double and everything else is single.
+
+## Functions
+1) Always have a new line above the start of a function.
+2) Always have a new line above any return calls.
