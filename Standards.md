@@ -17,6 +17,8 @@ Bad :
 Good :    
 `this.setState({password:input});`
 
+I think a good exception for this is double braces for `jsx`. I think it is fine to have `{{ <code> }}`.
+
 ## Multiline delimeters and Other Spacing
 Common delimeters that you will see are `:`, `=>`, `=`, `(`, `)` and so on. These should try to be aligned vertically.
 
