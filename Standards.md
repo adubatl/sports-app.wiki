@@ -40,7 +40,7 @@ const LoginView = styled.View`
 ```
 
 ## Curly Bois
-Do people prefer to do new line braces or prefer having the opening brace on the same line as existing code.  
+Do people prefer to do new line braces or prefer having the opening brace on the same line as existing code?  
 Basically:  
 ```
 setState({  
