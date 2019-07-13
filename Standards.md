@@ -79,3 +79,6 @@ setState(
 ```
 
 I, personally, am a fan of the newline style as I find it to be a lot easier to find matching braces, but I am going to leave this one up to further discussion.
+
+## Single v Double Quotes
+My preference is if it deals with styling then it is double and everything else is single.
