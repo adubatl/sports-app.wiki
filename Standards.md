@@ -1,0 +1,60 @@
+So first off let me say that standards are something that we should build and talk about together. These are here so we can keep our code maintainable and clean. These guidelines should be something that we heavily try to do. Eventually we should put in place a linter so we can actually keep these accounted for. However, I do not think that is a priority. If things start to get messy, however, it may.
+
+Please Feel free to add standards here, but do also read and discuss current standards.
+
+## Spacing
+For now, unless we come to another decision there should always be a space before and after `:`, `=`, `{`, `}`, `(`, `)`, `=>`.
+
+The decision for this is that it separates the code a lot more and allows for easier reading of said code.
+
+Bad :  
+`this.setState( { password : input } );`  
+Good :    
+`this.setState({password:input});`
+
+## Multiline delimeters
+Common delimeters that you will see are `:`, `=>`, `=`, `(`, `)` and so on. These should try to be aligned vertically.
+
+Bad :
+```tsx
+const LoginView = styled.View`
+  display   : flex;
+  flex-direction : column;
+  align-items : center;
+  justify-content : center;
+  width: 100%;
+  height : 100%;
+`;
+```
+
+Good :
+```tsx
+const LoginView = styled.View`
+  display         : flex;                                                                            
+  flex-direction  : column;
+  align-items     : center;
+  justify-content : center;
+  width           : 100%;
+  height          : 100%;
+`;
+```
+
+## Curly Bois
+Do people prefer to do new line braces or prefer having the opening brace on the same line as existing code.  
+Basically:  
+```
+setState({  
+...
+})
+```
+
+vs
+
+```
+setState(
+{
+...
+})
+```
+
+I, personally, am a fan of the newline style as I find it to be a lot easier to find matching braces, but I am going to leave this one up to further discussion.
