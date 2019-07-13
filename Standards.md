@@ -13,9 +13,11 @@ For now, unless we come to another decision there should always be a space befor
 The decision for this is that it separates the code a lot more and allows for easier reading of said code.
 
 Bad :  
-`this.setState( { password : input } );`  
-Good :    
 `this.setState({password:input});`
+
+Good :    
+`this.setState( { password : input } );`  
+
 
 I think a good exception for this is double braces for `jsx`. I think it is fine to have `{{ <code> }}`.
 
