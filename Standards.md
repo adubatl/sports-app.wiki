@@ -15,7 +15,7 @@ Bad :
 Good :    
 `this.setState({password:input});`
 
-## Multiline delimeters
+## Multiline delimeters and Other Spacing
 Common delimeters that you will see are `:`, `=>`, `=`, `(`, `)` and so on. These should try to be aligned vertically.
 
 Bad :
@@ -41,6 +41,22 @@ const LoginView = styled.View`
   height          : 100%;
 `;
 ```
+
+One additional thing is to also align the `from` for imports next to one another. This will make it easier to read packages and what is being imported.
+ 
+Bad :  
+```tsx
+import styled from "styled-components/native";                                          
+import { ImageBackground } from "react-native";
+import { globalPadding } from "../Components/constants";
+```
+
+Good :  
+```tsx
+import styled              from "styled-components/native";                                          
+import { ImageBackground } from "react-native";
+import { globalPadding }   from "../Components/constants";
+```  
 
 ## Curly Bois
 Do people prefer to do new line braces or prefer having the opening brace on the same line as existing code?  
