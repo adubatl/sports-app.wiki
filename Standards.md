@@ -20,6 +20,7 @@ Good :
 
 
 I think a good exception for this is double braces for `jsx`. I think it is fine to have `{{ <code> }}`.
+Another exception is when dealing with inline XML code. I don't think you should worry about putting spaces there. Alignment would be nice if possible.
 
 ## Multiline delimeters and Other Spacing
 Common delimeters that you will see are `:`, `=>`, `=`, `(`, `)` and so on. These should try to be aligned vertically.
