@@ -7,6 +7,12 @@ When it comes to some of these things having the right editor will help you imme
 
 Whatever editor you do choose please make sure your tab spaces are set to 2 and not 4. I did this based on what was already there. If we want to update the tab spaces to 4 later on we can do that.
 
+### Branches
+Please follow the naming convention below when making new branches:
+CardNumber_brief_feature_description
+
+Ex. `1_implement_base_home_dashboard`
+
 ## Spacing
 For now, unless we come to another decision there should always be a space before and after `:`, `=`, `{`, `}`, `(`, `)`, `=>`.
 
